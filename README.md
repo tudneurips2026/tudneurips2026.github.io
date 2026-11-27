@@ -39,15 +39,15 @@ sed -i 's/tudneurips2026\.github\.io/YOURNAME.github.io/g' index.html
 
 ## Before going public
 
-The **Paper**, **arXiv** and **Code** buttons are currently disabled "Coming Soon" chips, since none of the three
-targets exists yet. To turn one back into a working link, replace its
+The **Paper** and **arXiv** buttons link to arXiv 2610.05025. The **Code** button is still a disabled
+"Coming Soon" chip, since the repository is not public yet. To turn it back into a working link, replace its
 `<span class="button is-normal is-rounded is-coming-soon" ...>` with
 `<a href="..." target="_blank" class="external-link button is-normal is-rounded is-dark">`, and drop the
 "(Coming Soon)" suffix from the label.
 
-- [ ] Link the Paper and arXiv buttons, and add matching `citation_arxiv_id` / `citation_pdf_url` meta tags.
+- [x] Link the Paper and arXiv buttons, and add matching `citation_arxiv_id` / `citation_pdf_url` meta tags.
 - [ ] Link the Code button once the repository is public.
-- [ ] Remove the "Paper, arXiv & code will be linked here once available" tag once all three are live.
+- [ ] Remove the "Code will be linked here once available" tag once the Code button is live.
 - [ ] Fill in the BibTeX `pages`/`volume` fields once the proceedings entry exists.
 - [ ] Add an author homepage for Kuk-Jin Yoon if he has one.
 
