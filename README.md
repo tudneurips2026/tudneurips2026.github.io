@@ -39,15 +39,13 @@ sed -i 's/tudneurips2026\.github\.io/YOURNAME.github.io/g' index.html
 
 ## Before going public
 
-The **Paper** and **arXiv** buttons link to arXiv 2610.05025. The **Code** button is still a disabled
-"Coming Soon" chip, since the repository is not public yet. To turn it back into a working link, replace its
-`<span class="button is-normal is-rounded is-coming-soon" ...>` with
-`<a href="..." target="_blank" class="external-link button is-normal is-rounded is-dark">`, and drop the
-"(Coming Soon)" suffix from the label.
+The **Paper** and **arXiv** buttons link to arXiv 2610.05025, and the **Code** button links to the public
+repository https://github.com/hemin0806/TUD. The `.is-coming-soon` style in `index.html` is no longer used
+by any button; it stays in case a future link needs a disabled placeholder.
 
 - [x] Link the Paper and arXiv buttons, and add matching `citation_arxiv_id` / `citation_pdf_url` meta tags.
-- [ ] Link the Code button once the repository is public.
-- [ ] Remove the "Code will be linked here once available" tag once the Code button is live.
+- [x] Link the Code button once the repository is public.
+- [x] Remove the "Code will be linked here once available" tag once the Code button is live.
 - [ ] Fill in the BibTeX `pages`/`volume` fields once the proceedings entry exists.
 - [ ] Add an author homepage for Kuk-Jin Yoon if he has one.
 
