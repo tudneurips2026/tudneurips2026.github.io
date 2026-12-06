@@ -476,25 +476,25 @@
               <tr class="group"><td colspan="4">High budget (&asymp;17&ndash;18 calls / ep)</td></tr>
               <tr><td>Diff-DAgger</td><td>16.5</td><td>83.7</td><td>31.1</td></tr>
               <tr><td>BayesDiff</td><td>16.3</td><td>83.5</td><td>11.9</td></tr>
-              <tr><td>Visual (feature cosine)</td><td>17.2</td><td>83.0</td><td><strong>5.8</strong></td></tr>
+              <tr><td>Visual (feature cosine)</td><td>17.2</td><td>83.0</td><td>11.8</td></tr>
               <tr><td>AAC-entropy</td><td>16.4</td><td>82.7</td><td>28.7</td></tr>
               <tr><td>MC-AleaUQ</td><td>19.1</td><td>80.2</td><td>11.6</td></tr>
               <tr><td>GenUQ</td><td>17.3</td><td>74.7</td><td>29.7</td></tr>
-              <tr class="ours"><td>TUD (Ours)</td><td>16.1</td><td>90.3</td><td>10.2</td></tr>
+              <tr class="ours"><td>TUD (Ours)</td><td>17.8</td><td><strong>86.7</strong></td><td><strong>9.5</strong></td></tr>
               <tr class="group"><td colspan="4">Low budget (&asymp;8&ndash;10 calls / ep)</td></tr>
               <tr><td>Diff-DAgger</td><td>8.3</td><td>80.7</td><td>31.0</td></tr>
               <tr><td>BayesDiff</td><td>6.8</td><td>77.0</td><td>11.8</td></tr>
-              <tr><td>Visual (feature cosine)</td><td>9.3</td><td>79.8</td><td><strong>4.7</strong></td></tr>
+              <tr><td>Visual (feature cosine)</td><td>9.3</td><td>79.8</td><td>11.3</td></tr>
               <tr><td>AAC-entropy</td><td>10.1</td><td>77.2</td><td>27.7</td></tr>
               <tr><td>MC-AleaUQ</td><td>8.3</td><td>73.5</td><td>10.8</td></tr>
               <tr><td>GenUQ</td><td>8.9</td><td>73.8</td><td>30.4</td></tr>
-              <tr class="ours"><td>TUD (Ours)</td><td>8.7</td><td>82.0</td><td>8.9</td></tr>
+              <tr class="ours"><td>TUD (Ours)</td><td>9.0</td><td><strong>82.8</strong></td><td><strong>7.9</strong></td></tr>
             </tbody>
           </table>
         </div>
         <p class="table-note">
           VLA-Arena L0. Every method uses the same invocation rule and differs <em>only</em> in the scalar signal driving
-          the call-or-skip decision. TUD wins in both budget regimes while staying cheap to compute.
+          the call-or-skip decision. TUD has the highest success rate and the lowest wall-clock time in both budget regimes.
         </p>
 
         <br>
